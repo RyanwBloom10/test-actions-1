@@ -1,0 +1,15 @@
+name: branch-protection-test
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  branch-protection-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Simple echo
+        run: echo "Branch protection check passed"
